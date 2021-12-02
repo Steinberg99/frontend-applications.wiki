@@ -119,3 +119,5 @@ const Map = ({ mapType, subject }) => {
   );
 };
 ```
+
+Lees [hier](https://github.com/Steinberg99/frontend-applications/wiki/Dag-3) verder over mijn voortgang van dag 3.

@@ -7,3 +7,5 @@ Data met React doorgeven aan component.
 ### Herbruikbaar maken
 
 ColorScale object.
+
+Lees [hier](https://github.com/Steinberg99/frontend-applications/wiki/Dag-7) verder over mijn voortgang van dag 7.

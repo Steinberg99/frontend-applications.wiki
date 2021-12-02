@@ -70,3 +70,5 @@ export default Map;
 Door dit component te gebruiken in mijn applicatie ben ik in staat de volgende visualisaties te maken.
 
 ![kaarten](./images/kaarten.png)
+
+Lees [hier](https://github.com/Steinberg99/frontend-applications/wiki/Dag-2) verder over mijn voortgang van dag 2.
